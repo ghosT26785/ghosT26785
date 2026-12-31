@@ -21,4 +21,4 @@ AI Engineering student working mostly with machine learning, NLP, and data analy
 
 ### Links
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adri%C3%A1n-acosta-288b95392/)
+[![LinkedIn](https://img.shields.io/badge/LinkedLn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adri%C3%A1n-acosta-288b95392/)
